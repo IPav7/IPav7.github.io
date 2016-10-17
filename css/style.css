@@ -1,0 +1,345 @@
+
+@import url(../css/reset.css) screen;
+@import url(../css/animation.css) screen;
+
+@font-face
+{
+	font-family: Philosopher-Regular;
+	src: url(../fonts/Philosopher-Regular.ttf);
+}
+body
+{
+	background: url(../img/fon.jpg) no-repeat;
+	background-size: 100%;
+	margin: 0;
+
+}
+
+.header{
+  width: 980px;
+  margin: 0 auto;
+}
+
+ul.m
+{
+  width: 717px;
+	line-height: 40px;
+  margin:0;
+	padding: 0;
+  text-align: right;
+  display: inline-block;
+}
+li
+{
+	list-style-type: none;
+}
+li.menu
+{
+ 
+  margin: 25px;
+  right: 120px;
+	font-size: 10pt;
+}
+.menu a
+{
+	text-decoration: none;
+	color: #333333;
+	padding: 0 15px;
+	display: inline-block;
+  font-size: 15px;
+  font-family: Philosopher-Regular; 
+
+  border-radius: 100%;
+  transition: all 0.7s;
+}
+.menu a:hover
+{
+	background: #C9B8B8;
+	border-radius: 5%;
+}
+.logo
+{
+  display: inline-block;
+  vertical-align: middle;
+  width: 243px;
+  height: 48px;
+}
+
+.footer-menu{
+margin: 0 150px;
+position: relative;
+height: 40px;
+
+}
+.footer-menu_gallery div{
+ position: absolute;
+ top:1180px;
+
+}
+.Adress {
+  display: inline-block;
+  font-size: 15px;
+  font-family: Philosopher-Regular, sans-serif;
+  color: black;
+  line-height: 1.2;
+  text-align: left;
+  left: 150px;
+ }
+
+._facebook,
+._instagram,
+._twitter{
+  display: inline-block;
+  margin-right: 5px;
+}
+.rightaline{
+  position: absolute;
+  right: 0;
+  top:0;
+}
+a{
+  text-decoration: none;
+}
+a.link{
+	color: #BDADAD;
+  transition: color 0.7s ease-out;
+}
+a.link:hover{
+	color: red;
+}
+
+.ic img{
+	transition:  1.5s ease-out;
+}
+
+.ic:hover img{
+	transform: rotate(-360deg);
+	width: 32px;
+	height: 32px;
+}
+/*------------------------------------
+			Карусель на главной
+-------------------------------------*/
+
+
+
+#content-slider {
+  width:100%;
+  height:676px;
+  margin:0 auto 50px;
+
+}
+/* Слайдер */
+#slider {
+  background:#000;
+  border:2px solid #eaeaea;
+  box-shadow:0.5px 0.5px 4px rgba(0,0,0,0.7);
+  height: 676px;
+  width: 976px;
+  margin:40px auto 0;
+  overflow:visible;
+  position: relative;
+}
+
+#mask {
+  overflow:hidden;
+  height: 676px;
+
+}
+
+#slider ul {
+  margin:0;
+  padding:0;
+  position:relative;
+}
+#slider li {
+   width: 976px; /*Ширина изображения*/
+  height: 676px; /*Высота изображения*/
+  position:absolute;
+  top:-325px; /*Исходно положение (за пределами слайдера)*/
+  list-style:none;
+}
+
+#slider li.firstanimation {
+  animation:cycle 25s linear infinite; 
+}
+#slider li.secondanimation {
+  animation:cycletwo 25s linear infinite;   
+}
+#slider li.thirdanimation {
+  animation:cyclethree 25s linear infinite;  
+}
+#slider li.fourthanimation {
+  animation:cyclefour 25s linear infinite;  
+}
+#slider li.fiveanimation {
+  animation:cyclefive 25s linear infinite;   
+}
+
+#slider .tooltip {
+  background:rgba(0,0,0,0.7);
+  width:300px;
+  height:60px;
+  position:relative;
+  bottom:75px;
+  left:-320px;
+  transition:all 0.3s ease-in-out;
+  
+}
+#slider .tooltip h1 {
+  color:#fff;
+  font-family: Philosopher-Regular, sans-serif; 
+  font-size:24px;
+  font-weight:300;
+  line-height:60px;
+  padding:0 0 0 20px;
+}
+#slider li#first:hover .tooltip, 
+#slider li#second:hover .tooltip, 
+#slider li#third:hover .tooltip, 
+#slider li#fourth:hover .tooltip, 
+#slider li#five:hover .tooltip{
+  left:0px;
+}
+
+#slider:hover li, 
+#slider:hover .progress-bar {
+  animation-play-state:paused;
+}
+
+/* PROGRESS BAR */
+.progress-bar { 
+  position:relative;
+  top:-5px;
+  width:680px; 
+  height:5px;
+  background:#000;
+ animation:fullexpand 25s ease-out infinite;
+}
+
+
+/*-------------------------------------------------
+                Contact
+--------------------------------------------------*/
+.containerabout{
+  margin:0 auto 100.5px auto;
+  width: 980px;
+}
+
+.glavphotograph {
+  display: inline-block;
+  vertical-align: middle;
+  left: 150px;
+  top: 140px;
+  background: no-repeat fixed;
+  border: 1px solid #dedbdb;
+  border-radius: 10px;
+  width: 281px;
+  height: 442px;
+}
+
+.ContactText {
+  font-size: 18px;
+  font-family: "Times New Roman";
+  color: rgb(69, 69, 69);
+  font-style: italic;
+  line-height: 1;
+  text-align: center;
+  display: inline-block;
+  margin: 0 50px;
+  width: 539.802px;
+  height: 233px;
+}
+
+.ContactSvyaz{
+ 
+  font-size: 18px;
+  font-family: "Times New Roman";
+  color: rgb(69, 69, 69);
+  font-style: italic;
+  text-align: center;
+   left: 600.507px;
+ 
+}
+
+.contContayner{
+  margin: 10px auto 30px;
+  width:980px;
+  height: 676px;
+}
+
+.Map{
+margin: 50px auto;
+}
+
+
+/*---------------------------------------
+            Галерея
+---------------------------------------*/
+a img {
+    border: none; /* убираем рамку */
+   }
+.lightbox {
+/** определяем базовый стиль lightbox */
+  position: fixed;
+  overflow: hidden;
+  width: 0;
+  height: 0;
+  text-align: center;
+  top: 0;
+  left: 0;
+  background: rgba(0,0,0,0.8);
+}
+.lightbox img {
+/** базовый стиль изображений lightbox*/
+  width: 95%;
+  max-width: 800px;
+  height: auto;
+  margin: 5% auto;
+/** полная прозрачность изначально */
+  opacity: 0;
+  border: 1px solid #4D4D4D;
+
+/* трансформация прозрачности при открытии  */
+  transition: opacity 500ms ease-in;  
+}
+.lightbox:target {
+/** активируем lightbox при нажатии */
+  width: auto;
+  height: auto;
+  bottom: 0;
+  right: 0;
+/** удаляем контур по умолчанию */
+  outline: none;
+}
+.lightbox:target img {
+/** делаем элемент непрозрачным  */
+  opacity: 1;
+}
+
+.containerport{
+  margin: 0 auto 50px auto;
+  width: 980px;
+}
+.gallerycontayner{
+  margin: 0 auto 50px auto;
+  width: 980px;
+}
+.gallery{
+  
+  margin: 20px auto;
+  text-align: center;
+  vertical-align: middle;
+  left:10%;
+  right: 10%;
+}
+
+.image-gallery{
+  display: inline-block;
+  background: no-repeat fixed;
+  border: 1px solid #dedbdb;
+  border-radius: 7px;
+  height: 200px;
+  width: 270px;
+  margin: 15px;
+}
